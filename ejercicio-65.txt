@@ -1,0 +1,27 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package ejercicio.pkg65;
+import java.time.LocalDate;
+import java.time.DayOfWeek;
+
+/**
+ *
+ * @author Equipo
+ */
+public class Ejercicio65 {
+
+    /**
+     * @param args the command line arguments
+     */
+        public static boolean esViernes13(int ano, int mes, int dia) {
+        LocalDate fecha = LocalDate.of(ano, mes, dia);
+        return fecha.getDayOfWeek() == DayOfWeek.FRIDAY && fecha.getDayOfMonth() == 13;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(esViernes13(2025, 6, 13)); // true si es viernes 13
+         System.out.println(esViernes13(2025, 5, 13));
+    }
+}
